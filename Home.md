@@ -3,8 +3,9 @@ Welcome to the HEU-Checkin-COVID-19 wiki!
 资料
 
  - [疫情期间自动健康打卡暨 CAS 单点登录认证实践 - SiteForZJW](https://zjw1.top/2020/03/10/auto_checkin_during_covid19_and_cas_sso_learning/)
- - [checkin.rb Gist · XYenon](https://gist.github.com/XYenon/79317d63e7f769e5bdff5b595d709b65)
+ - [checkin.rb - Gist · XYenon](https://gist.github.com/XYenon/79317d63e7f769e5bdff5b595d709b65)
  - [python - Path in Variable with r' - Stack Overflow](https://stackoverflow.com/questions/28313886/path-in-variable-with-r)
  - [import - Python name 'os' is not defined - Stack Overflow](https://stackoverflow.com/questions/23048129/python-name-os-is-not-defined)
  - [logging - When to use the different log levels - Stack Overflow](https://stackoverflow.com/questions/2031163/when-to-use-the-different-log-levels)
  - [java - “Expected BEGIN_OBJECT but was STRING at line 1 column 1” - Stack Overflow](https://stackoverflow.com/questions/28418662/expected-begin-object-but-was-string-at-line-1-column-1)
+ - [Prerequisite to run headless chrome in Ubuntu - Medium · Lahiru J Ekanayake](https://medium.com/@ekanayake/prerequisite-to-run-headless-chrome-in-ubuntu-3fbc7a29be1c)
