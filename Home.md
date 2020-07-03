@@ -45,3 +45,7 @@ Welcome to the HEU-Checkin-COVID-19 wiki!
  - [Using Watir to run Selenium with Headless Chrome - Medium · Michal Peled](https://medium.com/myheritage-engineering/using-watir-to-run-selenium-with-headless-chrome-ec482b019c12)
 
    解决 Watir headless chrome 问题
+
+ - [ruby - Watir: get sometimes a Net::ReadTimeout error by launching chrome browser - Stack Overflow](https://stackoverflow.com/questions/47452276/watir-get-sometimes-a-netreadtimeout-error-by-launching-chrome-browser)
+
+   解决 Watir Net::ReadTimeout 报错
