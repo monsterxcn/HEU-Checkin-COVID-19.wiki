@@ -41,3 +41,7 @@ Welcome to the HEU-Checkin-COVID-19 wiki!
  - [ianwalter/puppeteer - GitHub](https://github.com/ianwalter/puppeteer)
 
    A GitHub Action / Docker image for Puppeteer, the Headless Chrome Node API - 也许能用在 Ruby 的 GitHub Actions 实现上？
+
+ - [Using Watir to run Selenium with Headless Chrome - Medium · Michal Peled](https://medium.com/myheritage-engineering/using-watir-to-run-selenium-with-headless-chrome-ec482b019c12)
+
+   解决 Watir headless chrome 问题
