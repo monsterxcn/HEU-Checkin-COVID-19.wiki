@@ -16,12 +16,12 @@
 
 在仓库设置 Settings 中找到 Secrets 栏进入，点击 `New repository secret` 添加，`Name` `Value` 按照下表填写相应内容。
 
-   | Name | Value | 备注 |
+   | Name | Value | 是否必需 |
    |:----:|:------|:-------:|
-   | SECRET_ID | 2020XXXXXX | 必须添加 |
-   | SECRET_PASS | PASSWORD | 必须添加 |
-   | SECRET_BOUND | fieldCXXXdqszdjtx,......,fieldMQJCRlxfs | 必须添加 |
-   | SECRET_DATA | {"_VAR_EXECUTE_INDEP_ORGANIZE_Name":"XXX学院",......,"_VAR_ENTRY_TAGS":"生活服务"} | 必须添加 |
+   | SECRET_ID | 2020XXXXXX | 必需 |
+   | SECRET_PASS | PASSWORD | 必需 |
+   | SECRET_BOUND | fieldCXXXdqszdjtx,......,fieldMQJCRlxfs | 必需 |
+   | SECRET_DATA | {"_VAR_EXECUTE_INDEP_ORGANIZE_Name":"XXX学院",......,"_VAR_ENTRY_TAGS":"生活服务"} | 必需 |
    | SECRET_WECHAT | https://sc.ftqq.com/SCU2785xxxxxxxxxxxxxxxxxxxxxxxad.send | 可选 |
 
 Python 版本的一般部署必须新增上表前 4 个 Secret，如果你希望使用 Server 酱微信提醒则需要再添加一个 `SECRET_WECHAT` 的 Secret。
