@@ -1,1 +1,0 @@
-这里介绍如何启用 [Server 酱](http://sc.ftqq.com/3.version) 微信提醒。
