@@ -1,6 +1,12 @@
 Welcome to the HEU-Checkin-COVID-19 wiki!
 
-资料和启发
+> ~~没想到 1202 年了，还需要这个项目来搞定平安行动打卡~~
+
+这个 Wiki 将会详细介绍此项目的使用方法。让知之甚少的朋友也能自行部署，帮助大家过一个不用早起的寒假。
+
+
+
+<details><summary>资料和启发</summary><br>
 
  - [疫情期间自动健康打卡暨 CAS 单点登录认证实践 - SiteForZJW](https://zjw1.top/2020/03/10/auto_checkin_during_covid19_and_cas_sso_learning/)
 
@@ -49,3 +55,5 @@ Welcome to the HEU-Checkin-COVID-19 wiki!
  - [ruby - Watir: get sometimes a Net::ReadTimeout error by launching chrome browser - Stack Overflow](https://stackoverflow.com/questions/47452276/watir-get-sometimes-a-netreadtimeout-error-by-launching-chrome-browser)
 
    解决 Watir Net::ReadTimeout 报错
+
+</details>
