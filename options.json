@@ -1,9 +1,4 @@
 {
-  "menu": {
-    "item": "{{#levelRepeat}}  {{/levelRepeat}}* [{{{title}}}]({{{link}}})\n",
-    "category": "{{#levelRepeat}}  {{/levelRepeat}}* {{#link}}[{{{title}}}]({{{link}}}){{/link}}{{^link}}{{{title}}}{{/link}}\n{{{subitems}}}",
-    "category-1": "{{{subitems}}}\n"
-  },
   "rules": {
     "exclude": [],
     "order": [
@@ -14,10 +9,5 @@
       "启用-SMTP-邮件提醒.md",
       "启用-Server-酱微信提醒.md"
     ]
-  },
-  "separator": ":-",
-  "linkTemplate": "./%s",
-  "menuFile": "_Sidebar.md",
-  "multilang": false,
-  "menuOnly": true
+  }
 }
