@@ -1,12 +1,12 @@
-这里介绍如何启用 SMTP 邮件提醒。你如果对此一无所知，也许可以看看如何 [启用 Server 酱微信提醒](https://github.com/monsterxcn/HEU-Checkin-COVID-19/wiki/%E5%90%AF%E7%94%A8-Server-%E9%85%B1%E5%BE%AE%E4%BF%A1%E6%8F%90%E9%86%92)。
-
 > 简单邮件传输协议（英语：Simple Mail Transfer Protocol，缩写：SMTP）是一个在互联网上传输电子邮件的标准。
 
-## 自有机器上启用邮件提醒
+这里介绍如何启用 SMTP 邮件提醒。你如果对此一无所知，也许可以看看如何 [启用 Server 酱微信提醒](https://github.com/monsterxcn/HEU-Checkin-COVID-19/wiki/%E5%90%AF%E7%94%A8-Server-%E9%85%B1%E5%BE%AE%E4%BF%A1%E6%8F%90%E9%86%92)。
 
 如果你正在使用 Python 版本的代码，那么很幸运，目前邮件提醒只在此版本上可用。
 
 如果你只有一个邮箱帐号，没关系，SMTP 发信人与收信人使用同一帐号亦可。
+
+## 自有机器上启用邮件提醒
 
 1. 在邮件服务提供商处开启 SMTP 服务，默认情况下邮箱未开启 SMTP。
 
