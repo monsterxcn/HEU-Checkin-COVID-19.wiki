@@ -30,10 +30,10 @@ HEU-Checkin-COVID-19 是一个旨在利用 GitHub Actions 为 HEU 宅家人士�
 ## Python/Ruby，Server/Actions？
 
  - Python 版本功能完整，SMTP 邮件提醒和 Server 酱微信提醒开启方便。
- - Ruby 版本只需要帐号密码，但是不支持邮件提醒。
+ - Ruby 版本只需要帐号密码，但是不支持邮件提醒，Server 酱也只在 Actions 部署时可用。
 
  + Server（自有机器）部署形式更灵活，调试方便。
- + Actions（GitHub）部署零开销，配置简单（尤其是 Ruby 版本）
+ + Actions 部署零开销，配置简单（尤其是 Ruby 版本）
 
 ## 仓库结构
 
