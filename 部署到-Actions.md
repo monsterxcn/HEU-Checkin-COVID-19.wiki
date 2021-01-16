@@ -43,7 +43,7 @@ GitHub 仓库默认不启用 Actions，需要手动开启。点击仓库名称�
 
 </details>
 
-> Fork 产生的仓库可能还存在某些 Actions 限制，若进入 Actions 页面后有「This workflow was disabled manually」的字样，点击右侧 `Enable workflow` 按钮继续启用即可。
+> Fork 产生的仓库可能还存在某些 Actions 限制，若进入 Actions 页面后有「This workflow was disabled manually」或「This scheduled workflow is disabled because scheduled workflows are disabled by default in forks」的字样，点击右侧 `Enable workflow` 按钮继续启用即可。
 
 ## 起飞
 
