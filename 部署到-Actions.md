@@ -1,6 +1,6 @@
 这里介绍如何使用 GitHub Actions 部署自动打卡任务。在部署前请先完成 [部署前的准备](https://github.com/monsterxcn/HEU-Checkin-COVID-19/wiki/%E9%83%A8%E7%BD%B2%E5%89%8D%E7%9A%84%E5%87%86%E5%A4%87)。
 
-> GitHub Actions 部署与自有机器的部署原理相同，需要的数据也跟部署的版本有关。
+> GitHub Actions 部署与自有机器的部署原理相同，需要的数据跟部署的版本有关。
 > 
 > 你可以在 [此处](https://docs.github.com/en/free-pro-team@latest/actions/reference/encrypted-secrets) 了解 GitHub Actions 部署中用到的 Secrets 的安全性。
 
@@ -22,9 +22,9 @@
    | SECRET_PASS | PASSWORD | 必需 |
    | SECRET_BOUND | fieldCXXXdqszdjtx,......,fieldMQJCRlxfs | 必需 |
    | SECRET_DATA | {"_VAR_EXECUTE_INDEP_ORGANIZE_Name":"XXX学院",......,"_VAR_ENTRY_TAGS":"生活服务"} | 必需 |
-   | SECRET_WECHAT | https://sc.ftqq.com/SCU2785xxxxxxxxxxxxxxxxxxxxxxxad.send | 可选 |
+   | SECRET_SCKEY | SCU2785xxxxxxxxxxxxxxxxxxx | 可选 |
 
-Python 版本的一般部署必须新增上表前 4 个 Secret，如果你希望使用 Server 酱微信提醒则需要再添加一个 `SECRET_WECHAT` 的 Secret。
+Python 版本的一般部署必须新增上表前 4 个 Secret，如果你希望使用 Server 酱微信提醒则需要再添加一个 `SECRET_SCKEY` 的 Secret。
 
 注意：
 
