@@ -28,7 +28,7 @@
 
 3. 修改打卡代码。
 
-   在 `/Server/checkin.py` 文件 149-171 行是使用 Python SMTP 发信的配置。
+   `/Server/checkin.py` 文件 149-168 行是使用 Python SMTP 发信的配置。
 
    将 **SMTP 服务器地址** **SMTP 发信邮箱** **SMTP 发信邮箱密码** 分别填入 151 152+154 153 行（**SMTP 发信邮箱** 同时填入 152 154 行）。
 
@@ -54,7 +54,7 @@ GitHub Actions 可以根据 workflow 执行情况发送提醒信件，你需要�
 
 ## Python SMTP 的更多细节
 
-根据是否使用 **SSL 加密发信**，Python 代码中的 SMTP 发信写法稍有不同。
+根据是否使用 **SSL 加密发信**，Python 代码中的 SMTP 连接服务器登陆邮箱的写法稍有不同。
 
  - 一般发信（不推荐）
 
@@ -88,4 +88,9 @@ smtpObj = smtplib.SMTP_SSL()
 smtpObj = smtplib.SMTP_SSL(mail_host)
 ```
 
-如果你安装的 Python **非最新版本**，请根据以上对 SMTP 发信稍作修改。
+如果你安装的 Python **非最新版本** 或 SMTP 服务器不支持 SSL 加密，请根据以上对下面两个文件相应位置稍作修改：
+
+```
+/Server/checkin.py    162-165 行
+/Actions/checkin.py   156-159 行
+```
