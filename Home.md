@@ -47,12 +47,14 @@ HEU-Checkin-COVID-19 是一个旨在利用 GitHub Actions 为 HEU 宅家人士�
 
 ## 文件结构
 
- - `/Server` 目录下是服务器或本地部署的文件
- - `/Actions` 目录下是 GitHub Actions 部署的文件
- - `/Self` 目录下是 Monst.x 自用的文件
  - `/.github/workflows` 目录下是 Actions 自动打卡的工作流文件
 
    其中 `delete-this-*.yml` 文件是 Monst.x 自用的工作流文件
+
+ - `/Actions` 目录下是 **GitHub Actions 部署的文件**
+ - `/Logs` 目录下是打卡生成的日志文件
+ - `/Self` 目录下是 Monst.x 自用的文件
+ - `/Server` 目录下是 **自有机器部署的文件**
 
 > 可以参考 Monst.x 自用部署启用 Server 酱微信提醒哦～
 
