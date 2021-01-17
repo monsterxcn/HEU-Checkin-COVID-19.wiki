@@ -54,7 +54,7 @@ GitHub Actions 可以根据 workflow 执行情况发送提醒信件，你需要�
 
 ## Python SMTP 的更多细节
 
-根据是否使用 SSL 加密发信，Python 代码中的 SMTP 发信写法稍有不同。
+根据是否使用 **SSL 加密发信**，Python 代码中的 SMTP 发信写法稍有不同。
 
  - 一般发信（不推荐）
 
@@ -74,7 +74,7 @@ smtpObj.login(mail_user,mail_pass)
 smtpObj.sendmail(sender, receivers, message.as_string())
 ```
 
-此外还需注意你使用的 Python 版本。根据之前的经验，Python 3.7+ 版本与旧版本 SSL 加密 SMTP 发信的写法稍有不同：
+此外还需注意你使用的 **Python 版本**。根据之前的经验，Python 3.7+ 版本与旧版本 SSL 加密 SMTP 发信的写法稍有不同：
 
  - Python 3.x 至 3.7 以下版本：
 
