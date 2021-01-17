@@ -20,7 +20,9 @@ Ruby 版本的 Actions 版本虽然也具有 Server 酱微信提醒功能，但�
 
 ![weibo@Easy](https://rmt.dogedoge.com/fetch/tingle/storage/webo.png?w=1280)
 
-使用 Server 酱开发者推荐的 [微信测试号](https://sct.ftqq.com/) 方案需要修改 `/Server/checkin.py` 174 行或者 `/Actions/checkin.py` 168 行的代码，暂未测试。
+使用 Server 酱开发者推荐的 [微信测试号](https://sct.ftqq.com/) 方案需要修改下方文件相应位置：
+
+ - `/Server/checkin.py` 171 行或者 `/Actions/checkin.py` 165 行
 
 ```python
 # 使用普通 Server 酱的代码
@@ -28,6 +30,16 @@ wcurl = 'https://sc.ftqq.com/' + mysckey + '.send'
 
 # 使用 sct.ftqq.com 的代码
 wcurl = 'https://sctapi.ftqq.com/' + mysckey + '.send'
+```
+
+ - `/.github/workflows/ruby.yml` 59 行
+
+```bash
+# 使用普通 Server 酱的代码
+$(echo 'https://sc.ftqq.com/'$SECRET_SCKEY'.send')
+
+# 使用 sct.ftqq.com 的代码
+$(echo 'https://sctapi.ftqq.com/'$SECRET_SCKEY'.send')
 ```
 
 </details>
@@ -38,19 +50,25 @@ wcurl = 'https://sctapi.ftqq.com/' + mysckey + '.send'
 
  - Python 版本
 
-   `/Actions/checkin.py` 将 168-171 行关于发送 Server 酱的微信提醒的代码取消注释
+   `/Actions/checkin.py` 将 25 行关于 `mysckey` 定义的代码取消注释
 
-   `/.github/workflows/python.yml` 确保 27 行步骤 `Execute` 的 `env` 中含有 `SECRET_SCKEY`
+   `/Actions/checkin.py` 将 165-168 行关于发送 Server 酱的微信提醒的代码取消注释
+
+   `/.github/workflows/python.yml` 将 34 行步骤 `Execute` 中 `SECRET_SCKEY` 环境变量定义的代码取消注释
 
  - Ruby 版本
 
-   `/.github/workflows/ruby.yml` 确保 44 行步骤 `Execute` 的 `env` 中含有 `SECRET_SCKEY` 并且 `run` 执行 `curl`。
+   `/.github/workflows/ruby.yml` 将 49 行步骤 `Execute` 中 `SECRET_SCKEY` 环境变量定义的代码取消注释
+
+   `/.github/workflows/ruby.yml` 将 51 行注释，将 52-60 行 curl 命令和一众 `echo` 取消注释
+
+> 上述修改中，将 `#` 放在某行开头即可将其「注释」，移除某行开头的所有 `#` 即可将其「取消注释」
 
 ## 自有机器上启用微信提醒
 
 根据 Wiki [部署到自有机器](https://github.com/monsterxcn/HEU-Checkin-COVID-19/wiki/%E9%83%A8%E7%BD%B2%E5%88%B0%E8%87%AA%E6%9C%89%E6%9C%BA%E5%99%A8)，你目前可以在 Python 版本的打卡代码中使用 Server 酱微信提醒。
 
-对 `/Actions/checkin.py` 文件进行两处修改：
+对 `/Server/checkin.py` 文件进行两处修改：
 
-1. 修改 31 行 `mysckey` 的值为 `SCKEY`
-2. 将 174-177 行关于发送 Server 酱的微信提醒的代码取消注释
+1. 将 31 行关于 `mysckey` 定义的代码取消注释，并赋值为 `SCKEY` 的值
+2. 将 171-174 行关于发送 Server 酱的微信提醒的代码取消注释
