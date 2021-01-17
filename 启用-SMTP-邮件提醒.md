@@ -50,7 +50,7 @@ GitHub Actions 可以根据 workflow 执行情况发送提醒信件，你需要�
 
 启用此设置后所有 Actions 运行情况都会推送邮件。但是，一般情况下 **即使收到 GitHub Actions 工作流执行成功的信件，也并不能表明打卡成功**。所以作者使用了 **Server 酱微信提醒** 作为替代方案。如果您在使用 Actions 部署，建议 [启用 Server 酱微信提醒](https://github.com/monsterxcn/HEU-Checkin-COVID-19/wiki/%E5%90%AF%E7%94%A8-Server-%E9%85%B1%E5%BE%AE%E4%BF%A1%E6%8F%90%E9%86%92)。
 
-此外，如果你对项目中使用 Secrets 定义 HEU 网络认证帐号密码的方式十分理解，你完全可以使用类似的办法定义 SMTP 邮件提醒设置，修改 `/Actions/checkin.py` 和 `/.github/workflows/python.yml` 两个文件即可在 GitHub Actions 上获得与自有机器部署完全相同的体验。
+此外，如果你对项目中使用 Secrets 定义 HEU 网络认证帐号密码的方式十分理解，你完全可以使用类似的办法定义 SMTP 邮件提醒的设置项，修改 `/Actions/checkin.py` 和 `/.github/workflows/python.yml` 两个文件即可在 GitHub Actions 上获得与自有机器部署完全相同的 SMTP 邮件提醒体验。
 
 ## Python SMTP 的更多细节
 
