@@ -30,8 +30,8 @@ Python 版本的一般部署必须新增上表前 4 个 Secret，如果你希望
 
  - `Name` 的值不区分大小写
  - `Value` 的值不需要使用 `''` `‘’` `""` `“”` 等包围
- - Ruby 版本的一般部署只需要新增上表中前两个 Secret
- - GitHub Actions 部署时没有 SMTP 发信功能
+ - Ruby 版本的基础部署只需要新增上表中前两个 Secret
+ - GitHub Actions 部署时没有 SMTP 发信功能，Python 版本可稍作修改以启用
 
 ### 启用 Actions
 
@@ -47,9 +47,14 @@ GitHub 仓库默认不启用 Actions，需要手动开启。点击仓库名称�
 
 ## 起飞
 
-在 Actions 页面手动运行一次 Actions，如果配置正确此后打卡任务将在北京时间每天上午 7 点执行。
+在 Actions 页面手动运行一次 Actions，如果配置正确此后打卡任务将定时执行。Python 打卡在东八区时间每天上午 7:00 8:00 执行，Ruby 打卡在东八区时间每天上午 7:30 8:30 执行。
 
-自动打卡时间在 `/.github/workflows/python.yml` 文件第 6 行以 UTC 标准时间的形式定义，你可以自行修改。
+如果觉得此时间点打卡效果较差，可以考虑将打卡任务时间设为东八区时间上午 10:00 左右，此时 GitHub Actions 与校园网络连接效果可能更好。自动打卡时间在下面给出的文件中以 UTC 标准时间的形式定义，你可以自行修改。
+
+```
+/.github/workflows/python.yml  第 6 行
+/.github/workflows/ruby.yml   第 12 行
+```
 
 <details><summary>如何手动运行 Actions？</summary><br>
 
