@@ -4,7 +4,7 @@
 
 Python 版本代码内放置了 Server 酱微信提醒的代码，无论是在自有机器还是 Actions 上部署你都可以轻松启用。
 
-Ruby 版本的 Actions 版本虽然也具有 Server 酱微信提醒功能，但原理是在 Actions 环境内执行 Linux 命令 `curl` 发送 HTTP 请求。所以如果你在自有机器上部署 Ruby 打卡，此功能还需要自行配置。
+Ruby 版本的 Actions 版本虽然也具有 Server 酱微信提醒功能，但原理是在 Actions 环境内执行 Linux 命令 `curl` 发送 HTTP 请求。所以如果你在自有机器上部署 Ruby 打卡，此功能还需要配置。
 
 ## 绑定微信帐号
 
@@ -64,9 +64,11 @@ $(echo 'https://sctapi.ftqq.com/'$SECRET_SCKEY'.send')
 
 > 上述修改中，将 `#` 放在某行开头即可将其「注释」，移除某行开头的所有 `#` 即可将其「取消注释」
 
+> 修改 `.yml` 文件后请手动执行一次确认配置正确
+
 ## 自有机器上启用微信提醒
 
-根据 Wiki [部署到自有机器](https://github.com/monsterxcn/HEU-Checkin-COVID-19/wiki/%E9%83%A8%E7%BD%B2%E5%88%B0%E8%87%AA%E6%9C%89%E6%9C%BA%E5%99%A8)，你目前可以在 Python 版本的打卡代码中使用 Server 酱微信提醒。
+根据 Wiki [部署到自有机器](https://github.com/monsterxcn/HEU-Checkin-COVID-19/wiki/%E9%83%A8%E7%BD%B2%E5%88%B0%E8%87%AA%E6%9C%89%E6%9C%BA%E5%99%A8)，目前可以在 Python 版本的打卡代码中使用 Server 酱微信提醒。
 
 对 `/Server/checkin.py` 文件进行两处修改：
 
