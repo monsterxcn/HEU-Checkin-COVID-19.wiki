@@ -56,7 +56,7 @@ $(echo 'https://sctapi.ftqq.com/'$SECRET_SCKEY'.send')
 
    `/Actions/checkin.py` 将 25 行关于 `mysckey` 定义的代码注释。
 
-   `/Actions/checkin.py` 将 165-168 行关于发送 Server 酱微信提醒的代码注释。
+   `/Actions/checkin.py` 将 165-171 行关于发送 Server 酱微信提醒的代码注释。
 
    `/.github/workflows/python.yml` 将 34 行步骤 `Execute` 中 `SECRET_SCKEY` 环境变量定义的代码注释。
 
@@ -77,4 +77,4 @@ $(echo 'https://sctapi.ftqq.com/'$SECRET_SCKEY'.send')
 对 `/Server/checkin.py` 文件进行两处修改：
 
 1. 将 31 行关于 `mysckey` 定义的代码取消注释，并赋值为 `SCKEY` 的值
-2. 将 171-174 行关于发送 Server 酱微信提醒的代码取消注释
+2. 将 171-177 行关于发送 Server 酱微信提醒的代码取消注释
