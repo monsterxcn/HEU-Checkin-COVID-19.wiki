@@ -4,7 +4,7 @@
 
 Python 版本代码内放置了 Server 酱微信提醒的代码，无论是在自有机器还是 Actions 上部署你都可以轻松启用。
 
-Ruby 版本的 Actions 版本虽然也具有 Server 酱微信提醒功能，但原理是在 Actions 环境内执行 Linux 命令 `curl` 发送 HTTP 请求。所以如果你在自有机器上部署 Ruby 打卡，此功能还需要配置。
+Ruby 版本的 Actions 版本虽然也具有 Server 酱微信提醒功能，但原理是在 Actions 环境内执行 Linux 命令 `curl` 发送 HTTP 请求。所以如果你在自有机器上部署 Ruby 打卡，此功能还需要自行配置。
 
 ## 绑定微信帐号
 
