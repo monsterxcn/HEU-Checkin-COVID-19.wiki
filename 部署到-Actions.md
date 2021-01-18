@@ -16,10 +16,10 @@
 
    | Name | Value | 是否必需 |
    |:----:|:------|:-------:|
-   | SECRET_ID | 2020XXXXXX | py rb 必需 |
-   | SECRET_PASS | PASSWORD | py rb 必需 |
-   | SECRET_BOUND | fieldCXXXdqszdjtx,......,fieldMQJCRlxfs | py 必需 |
-   | SECRET_DATA | {"_VAR_EXECUTE_INDEP_ORGANIZE_Name":"XXX学院",......,"_VAR_ENTRY_TAGS":"生活服务"} | py 必需 |
+   | SECRET_ID | 2020XXXXXX | py rb |
+   | SECRET_PASS | PASSWORD | py rb |
+   | SECRET_BOUND | fieldCXXXdqszdjtx,......,fieldMQJCRlxfs | py |
+   | SECRET_DATA | {"_VAR_EXECUTE_INDEP_ORGANIZE_Name":"XXX学院",......,"_VAR_ENTRY_TAGS":"生活服务"} | py |
    | SECRET_SCKEY | SCU2785xxxxxxxxxxxxxxxxxxx | 可选 |
 
 注意：
