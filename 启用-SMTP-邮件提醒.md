@@ -62,35 +62,35 @@ GitHub Actions 可以根据 workflow 执行情况发送提醒信件，你需要�
 
  - 一般发信（不推荐）
 
-```python
-smtpObj = smtplib.SMTP()
-smtpObj.connect(mail_host, 25)
-smtpObj.login(mail_user,mail_pass)
-smtpObj.sendmail(sender, receivers, message.as_string())
-```
+   ```python
+   smtpObj = smtplib.SMTP()
+   smtpObj.connect(mail_host, 25)
+   smtpObj.login(mail_user,mail_pass)
+   smtpObj.sendmail(sender, receivers, message.as_string())
+   ```
 
  - SSL 加密发信
 
-```python
-smtpObj = smtplib.SMTP_SSL()
-smtpObj.connect(mail_host, 465)
-smtpObj.login(mail_user,mail_pass)
-smtpObj.sendmail(sender, receivers, message.as_string())
-```
+   ```python
+   smtpObj = smtplib.SMTP_SSL()
+   smtpObj.connect(mail_host, 465)
+   smtpObj.login(mail_user,mail_pass)
+   smtpObj.sendmail(sender, receivers, message.as_string())
+   ```
 
 此外还需注意你使用的 **Python 版本**。根据之前的经验，Python 3.7+ 版本与旧版本 SSL 加密 SMTP 发信的写法稍有不同：
 
  - Python 3.x 至 3.7 以下版本
 
-```python
-smtpObj = smtplib.SMTP_SSL()
-```
+   ```python
+   smtpObj = smtplib.SMTP_SSL()
+   ```
 
  - Python 3.7 及 3.7 以上版本
 
-```python
-smtpObj = smtplib.SMTP_SSL(mail_host)
-```
+   ```python
+   smtpObj = smtplib.SMTP_SSL(mail_host)
+   ```
 
 如果你安装的 Python **非最新版本** 或 SMTP 服务器不支持 SSL 加密，请根据以上对下面两个文件相应位置稍作修改：
 
