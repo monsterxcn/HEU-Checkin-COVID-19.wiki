@@ -64,7 +64,7 @@ $(echo 'https://sctapi.ftqq.com/'$SECRET_SCKEY'.send')
 
    `/.github/workflows/ruby.yml` 将 49 行步骤 `Execute` 中 `SECRET_SCKEY` 环境变量定义的代码注释。
 
-   `/.github/workflows/ruby.yml` 将 51 行注释，将 52-57 行 Linux 命令注释。
+   `/.github/workflows/ruby.yml` 将 51 行取消注释，将 52-57 行 Linux 命令注释。
 
 上述修改中，将 `#` 放在某行开头即可将其「注释」，移除某行开头的所有 `#` 即可将其「取消注释」。修改 `.yml` 文件后请手动执行一次，确保配置正确。
 
