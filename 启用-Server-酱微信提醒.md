@@ -48,21 +48,27 @@ $(echo 'https://sctapi.ftqq.com/'$SECRET_SCKEY'.send')
 
 根据 Wiki [部署到 Actions](https://github.com/monsterxcn/HEU-Checkin-COVID-19/wiki/%E9%83%A8%E7%BD%B2%E5%88%B0-Actions)，添加 Fork 仓库的 Secrets 时添加一项 Name 为 `SECRET_SCKEY`，Value 为 `SCKEY` 的 Secret。
 
+现在 Actions 部署默认启用 Server 酱微信提醒啦～
+
+<details><summary>不想开启 Server 酱微信提醒？</summary><br>
+
  - Python 版本
 
-   `/Actions/checkin.py` 将 25 行关于 `mysckey` 定义的代码取消注释。
+   `/Actions/checkin.py` 将 25 行关于 `mysckey` 定义的代码注释。
 
-   `/Actions/checkin.py` 将 165-168 行关于发送 Server 酱微信提醒的代码取消注释。
+   `/Actions/checkin.py` 将 165-168 行关于发送 Server 酱微信提醒的代码注释。
 
-   `/.github/workflows/python.yml` 将 34 行步骤 `Execute` 中 `SECRET_SCKEY` 环境变量定义的代码取消注释。
+   `/.github/workflows/python.yml` 将 34 行步骤 `Execute` 中 `SECRET_SCKEY` 环境变量定义的代码注释。
 
  - Ruby 版本
 
-   `/.github/workflows/ruby.yml` 将 49 行步骤 `Execute` 中 `SECRET_SCKEY` 环境变量定义的代码取消注释。
+   `/.github/workflows/ruby.yml` 将 49 行步骤 `Execute` 中 `SECRET_SCKEY` 环境变量定义的代码注释。
 
-   `/.github/workflows/ruby.yml` 将 51 行注释，将 52-60 行 curl 命令和一众 `echo` 取消注释。
+   `/.github/workflows/ruby.yml` 将 51 行注释，将 52-57 行 Linux 命令注释。
 
 上述修改中，将 `#` 放在某行开头即可将其「注释」，移除某行开头的所有 `#` 即可将其「取消注释」。修改 `.yml` 文件后请手动执行一次，确保配置正确。
+
+</details>
 
 ## 自有机器上启用微信提醒
 
