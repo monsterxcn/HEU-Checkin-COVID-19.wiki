@@ -6,7 +6,7 @@ Python 版本代码内放置了 Server 酱微信提醒的代码，无论是在�
 
 Ruby 版本的 Actions 版本虽然也具有 Server 酱微信提醒功能，但原理是在 Actions 环境内执行 Linux 命令 `curl` 发送 HTTP 请求。所以如果你在自有机器上部署 Ruby 打卡，此功能还需要自行配置。
 
-## 绑定微信帐号
+## 准备工作
 
 绑定微信帐号需要关注一个头像二次元的公众号，该公众号仅用于接收 Server 酱产生的微信提醒，除服务相关内容基本没有垃圾消息推送。绑定微信帐号后从 Server 酱网站上获取本项目需要用到的 `SCKEY`。
 
@@ -50,21 +50,19 @@ $(echo 'https://sctapi.ftqq.com/'$SECRET_SCKEY'.send')
 
  - Python 版本
 
-   `/Actions/checkin.py` 将 25 行关于 `mysckey` 定义的代码取消注释
+   `/Actions/checkin.py` 将 25 行关于 `mysckey` 定义的代码取消注释。
 
-   `/Actions/checkin.py` 将 165-168 行关于发送 Server 酱微信提醒的代码取消注释
+   `/Actions/checkin.py` 将 165-168 行关于发送 Server 酱微信提醒的代码取消注释。
 
-   `/.github/workflows/python.yml` 将 34 行步骤 `Execute` 中 `SECRET_SCKEY` 环境变量定义的代码取消注释
+   `/.github/workflows/python.yml` 将 34 行步骤 `Execute` 中 `SECRET_SCKEY` 环境变量定义的代码取消注释。
 
  - Ruby 版本
 
-   `/.github/workflows/ruby.yml` 将 49 行步骤 `Execute` 中 `SECRET_SCKEY` 环境变量定义的代码取消注释
+   `/.github/workflows/ruby.yml` 将 49 行步骤 `Execute` 中 `SECRET_SCKEY` 环境变量定义的代码取消注释。
 
-   `/.github/workflows/ruby.yml` 将 51 行注释，将 52-60 行 curl 命令和一众 `echo` 取消注释
+   `/.github/workflows/ruby.yml` 将 51 行注释，将 52-60 行 curl 命令和一众 `echo` 取消注释。
 
-> 上述修改中，将 `#` 放在某行开头即可将其「注释」，移除某行开头的所有 `#` 即可将其「取消注释」
-
-> 修改 `.yml` 文件后请手动执行一次确认配置正确
+> 上述修改中，将 `#` 放在某行开头即可将其「注释」，移除某行开头的所有 `#` 即可将其「取消注释」。修改 `.yml` 文件后请手动执行一次，确保配置正确。
 
 ## 自有机器上启用微信提醒
 
