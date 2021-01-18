@@ -10,8 +10,8 @@ HEU-Checkin-COVID-19 是一个旨在利用 GitHub Actions 为 HEU 宅家人士�
 ## 快速开始
 
  1. Fork 此仓库
- 2. 启用仓库 Actions
- 3. 添加 Secrets
+ 2. 添加 Secrets
+ 3. 启用 Actions
  4. 手动执行一次 Action
  5. 起飞
 
@@ -41,8 +41,6 @@ HEU-Checkin-COVID-19 是一个旨在利用 GitHub Actions 为 HEU 宅家人士�
  - 如果你感觉获取表单数据小菜一碟，那么作者推荐使用 Python 版本 Actions 部署。
  - 如果你有一台保持开机的国内 Linux 服务器，那么 Ruby 版本的自有机器部署也可以考虑。
  - 如果你觉得获取表单数据稍有难度，且没有保持开机的自有机器，那么作者推荐使用 Ruby 版本 Actions 部署。
-
-> 仓库默认 Actions 打卡的时间为东八区 7:00 8:00 执行 Python 打卡，东八区 7:30 8:30 执行 Ruby 打卡。如果觉得此时打卡效果较差，可以考虑将打卡任务时间设为东八区 10:00 左右，此时 GitHub Actions 与校园网络连接效果可能更好。
 
 
 ## 文件结构
