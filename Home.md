@@ -2,7 +2,7 @@ HEU-Checkin-COVID-19 是一个旨在利用 GitHub Actions 为 HEU 宅家人士�
 
 这个 Wiki 将会详细介绍此项目的使用方法。让知之甚少的朋友也能自行部署，帮助大家过一个不用早起的寒假。
 
-> **近期校园网络调整引起的打卡失败已经修复，多谢 [@liulu1998](https://github.com/liulu1998) 和 [@amberOoO](https://github.com/amberOoO) 的修改。Python 和 Ruby 版本均已测试可用，保险起见建议您执行多次定时任务防止遗漏。**
+> **近期校园网络调整引起的打卡失败已经修复，多谢 [@liulu1998](https://github.com/liulu1998) 和 [@amberOoO](https://github.com/amberOoO) 的修改🙏。Python 和 Ruby 版本均已测试可用，保险起见建议您执行多次定时任务防止遗漏。**
 
 > 作者案：没想到 1202 年了，还需要这个项目来搞定平安行动打卡？
 
