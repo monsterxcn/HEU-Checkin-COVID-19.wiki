@@ -6,6 +6,7 @@ HEU-Checkin-COVID-19 是一个旨在利用 GitHub Actions 为 HEU 宅家人士�
 
 > 作者案：没想到 1202 年了，还需要这个项目来搞定平安行动打卡？
 
+**今天好像有点问题，替代方案推荐这个项目：[@SBBTD/HEUAutoCheckin-COVID-19/blob/master/checkin.py](https://github.com/SBBTD/HEUAutoCheckin-COVID-19/blob/master/checkin.py)**
 
 ## 快速开始
 
