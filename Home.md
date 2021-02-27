@@ -6,7 +6,6 @@ HEU-Checkin-COVID-19 是一个旨在利用 GitHub Actions 为 HEU 宅家人士�
 
 > 作者案：没想到 1202 年了，还需要这个项目来搞定平安行动打卡？
 
-**今天好像有点问题，替代方案推荐这个项目：[@SBBTD/HEUAutoCheckin-COVID-19](https://github.com/SBBTD/HEUAutoCheckin-COVID-19)**
 
 ## 快速开始
 
@@ -65,6 +64,7 @@ HEU-Checkin-COVID-19 是一个旨在利用 GitHub Actions 为 HEU 宅家人士�
  - Ruby 版本打卡由于网络连接质量、校园服务器响应等某种问题可能出现失败，建议在 Linux 自有机器部署
  - 如需停止 Action 自动打卡，请手动在 Actions 页面 Disable workflow 或删除 `.github/workerflows` 文件夹下 `.yml` 文件
  - 使用本项目因操作不当导致的平安行动打卡错误责任自负
+ - 当本项目不可用时，替代方案推荐使用 [@SBBTD/HEUAutoCheckin-COVID-19](https://github.com/SBBTD/HEUAutoCheckin-COVID-19)
  - 代码来自 [ZJW](https://zjw1.top/2020/03/10/auto_checkin_during_covid19_and_cas_sso_learning/) | [XYenon](https://gist.github.com/XYenon/79317d63e7f769e5bdff5b595d709b65) | [@liulu1998](https://github.com/liulu1998/HEU-Checkin-COVID-19/) | [@amberOoO](https://github.com/amberOoO/HEU-Checkin-COVID-19/) | [Monst.x](https://monsterx.cn)
 
 
