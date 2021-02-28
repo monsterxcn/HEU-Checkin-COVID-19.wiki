@@ -22,7 +22,7 @@ Ruby 版本的 Actions 版本虽然也具有 Server 酱微信提醒功能，但�
 
 使用 Server 酱开发者推荐的 [微信测试号](https://sct.ftqq.com/) 方案需要修改下方文件相应位置：
 
- - `/Server/checkin.py` 171 行或者 `/Actions/checkin.py` 165 行
+ - `/Server/checkin.py` 174 行或者 `/Actions/checkin.py` 168 行
 
 ```python
 # 使用普通 Server 酱的代码
@@ -56,7 +56,7 @@ $(echo 'https://sctapi.ftqq.com/'$SECRET_SCKEY'.send')
 
    `/Actions/checkin.py` 将 25 行关于 `mysckey` 定义的代码注释。
 
-   `/Actions/checkin.py` 将 165-171 行关于发送 Server 酱微信提醒的代码注释。
+   `/Actions/checkin.py` 将 168-174 行关于发送 Server 酱微信提醒的代码注释。
 
    `/.github/workflows/python.yml` 将 34 行步骤 `Execute` 中 `SECRET_SCKEY` 环境变量定义的代码注释。
 
@@ -77,4 +77,4 @@ $(echo 'https://sctapi.ftqq.com/'$SECRET_SCKEY'.send')
 对 `/Server/checkin.py` 文件进行两处修改：
 
 1. 将 31 行关于 `mysckey` 定义的代码取消注释，并赋值为 `SCKEY` 的值
-2. 将 171-177 行关于发送 Server 酱微信提醒的代码取消注释
+2. 将 174-180 行关于发送 Server 酱微信提醒的代码取消注释
